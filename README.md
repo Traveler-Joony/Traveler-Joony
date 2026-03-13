@@ -56,17 +56,6 @@ Currently working on stock market manipulation detection and collaborative robot
 
 ---
 
-## AICS Lab
-
-At the AI Convergence Software Lab, I wear multiple hats:
-
-- **Researcher** — Financial AI, computer vision, space weather prediction
-- **Lab Infrastructure** — Set up Tailscale-based remote network (Raspberry Pi subnet router), Synology NAS (SA6400), Wake-on-LAN, Oracle Cloud VPS with Nginx reverse proxy
-- **Teaching Assistant** — Supporting undergraduate courses
-- **Recruitment & Operations** — Lab recruitment presentations, management systems (Docker/FastAPI/React)
-
----
-
 ## WJ Media
 
 Founded and running a media production company:
