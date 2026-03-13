@@ -68,7 +68,7 @@ Founded and running a media production company:
 
 ## Music
 
-15 years of musical journey — from piano to trombone to the conductor's podium.
+19 years of musical journey — from piano to trombone to the conductor's podium.
  
 ### Conducting
 | Period | Ensemble | Role |
@@ -81,8 +81,8 @@ Founded and running a media production company:
 | Period | Ensemble | Role |
 |--------|----------|------|
 | 2025.06 – Present | Asan Symphonic Wind Orchestra | 1st Trombone |
-| 2024.03 – Present | Libertinus Orchestra | Principal Trombone |
-| 2023.08 – 2025.12 | Yooth Artist Orchestra | Principal Trombone |
+| 2021.03 – Present | Libertinus Orchestra | Principal Trombone |
+| 2023.08 – Present | Yooth Artist Orchestra | Principal Trombone |
 | 2023.08 – 2025.10 | Echo of Elegance | Trombone Session |
  
 ### Background
