@@ -74,7 +74,7 @@ Founded and running a media production company:
 | Period | Ensemble | Role |
 |--------|----------|------|
 | 2024.06 – 2025.12 | Libertinus Orchestra | Conductor |
-| 2024.01 – 2024.12 | Yooth Artist Orchestra | Conductor |
+| 2024.01 – 2024.12 | Youth Artist Orchestra | Conductor |
 | 2025.06 – 2025.07 | Weekend Concerto | Guest Conductor |
  
 ### Trombone Performance
@@ -82,7 +82,7 @@ Founded and running a media production company:
 |--------|----------|------|
 | 2025.06 – Present | Asan Symphonic Wind Orchestra | 1st Trombone |
 | 2021.03 – Present | Libertinus Orchestra | Principal Trombone |
-| 2023.08 – Present | Yooth Artist Orchestra | Principal Trombone |
+| 2023.08 – Present | Youth Artist Orchestra | Principal Trombone |
 | 2023.08 – 2025.10 | Echo of Elegance | Trombone Session |
  
 ### Background
